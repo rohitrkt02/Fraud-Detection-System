@@ -1,0 +1,61 @@
+# 🧠 Python-related ignores
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 🧪 Virtual environments
+venv/
+env/
+.venv/
+
+# 🧰 VS Code settings
+.vscode/
+.settings/
+
+# 🗂️ Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# 📦 Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 🧹 Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# 📊 Data / temporary files
+.DS_Store
+Thumbs.db
+*.csv~
+*.tmp
+*.bak
+
+# 🚫 Model checkpoints / large files
+*.h5
+*.pkl
+*.joblib
+!model.pkl
+!scaler.pkl
+
+# 📜 Streamlit config cache
+.streamlit/
+
+# 🌍 OS / IDE specific
+*.swp
+*.swo
+.idea/
