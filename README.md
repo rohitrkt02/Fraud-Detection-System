@@ -150,7 +150,7 @@ A modern, minimal light-theme dashboard with interactive dropdowns and predictio
 
 **Rohit Kumar Gupta**  
 💼 Aspiring Data Scientist & Full-Stack Developer  
-📧 rohit@example.com  
+📧 rohitkumargupta502@gmail.com  
 🔗 [LinkedIn](https://linkedin.com/in/rohit-kumar-gupta-b1a6a0252) • [GitHub](https://github.com/rohitrkt02)
 
 ---
